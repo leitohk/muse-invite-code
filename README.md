@@ -2,7 +2,7 @@
 
 > **My own Muse invite code: `PPNZ72`**
 >
-> **19 uses left — checked on 19 Dec 2026.**
+> **14 uses left — checked on 22 Dec 2026.**
 
 **Full disclosure:** `PPNZ72` is my own invite code. If you redeem it, **both of us receive 1 billion tokens** — you get 1 billion tokens, and I get 1 billion tokens.
 
@@ -27,7 +27,7 @@ That is it. The important part is the deadline: **redeem within 48 hours of join
 
 - **Cost:** free. Never pay for an invite code.
 - **Code:** `PPNZ72`
-- **Uses left:** 19 (checked 19 Dec 2026 — this number goes down as people redeem it, so it may be lower by the time you read this)
+- **Uses left:** 14 (checked 22 Dec 2026 — this number goes down as people redeem it, so it may be lower by the time you read this)
 - **Deadline:** redeem within 48 hours of joining Muse
 - **Where to join:** [muse.ai/join](https://muse.ai/join)
 
@@ -63,7 +63,7 @@ Check the spelling character by character: `P` `P` `N` `Z` `7` `2`. Use capital 
 The most common reason is the 48-hour window: if more than 48 hours have passed since you joined, the code may no longer be redeemable on that account. Unfortunately there is nothing I can do from my side to extend that window.
 
 **"The code has no uses left."**
-`PPNZ72` had **19 uses left when I checked on 19 Dec 2026**, but uses are first-come, first-served. If they have run out since then, the code simply will not work anymore — please do not buy a replacement code from anyone.
+`PPNZ72` had **14 uses left when I checked on 22 Dec 2026**, but uses are first-come, first-served. If they have run out since then, the code simply will not work anymore — please do not buy a replacement code from anyone.
 
 **I cannot find anywhere to enter a code.**
 Make sure you are signed in, look in your profile and settings areas on both the web and the app, and update the app if an update is available. Try the other platform (web if you were in the app, app if you were on the web). Remember the 48-hour clock is ticking from when you joined.
@@ -86,7 +86,7 @@ Yes. Redeeming `PPNZ72` costs you nothing. Never pay anyone for a Muse invite co
 Both sides get **1 billion tokens**: you receive 1 billion tokens for redeeming, and I receive 1 billion tokens as the code owner. That is why I am sharing it — it helps both of us.
 
 **How many uses are left?**
-**19 uses left, checked on 19 Dec 2026.** The count drops as people redeem the code, so it may be lower now.
+**14 uses left, checked on 22 Dec 2026.** The count drops as people redeem the code, so it may be lower now.
 
 **How long do I have to redeem it?**
 **Within 48 hours of joining Muse.** Join at [muse.ai/join](https://muse.ai/join) and redeem right away to be safe.
@@ -104,44 +104,44 @@ No. This is my personal guide to sharing my own invite code, `PPNZ72`. For anyth
 
 ## Español
 
-**Mi propio código de invitación de Muse: `PPNZ72`** — **quedan 19 usos (verificado el 19 de diciembre de 2026)**.
+**Mi propio código de invitación de Muse: `PPNZ72`** — **quedan 14 usos (verificado el 22 de diciembre de 2026)**.
 
 1. Únete a Muse en [muse.ai/join](https://muse.ai/join) y crea tu cuenta.
 2. **Dentro de las 48 horas** posteriores a unirte, abre Muse en la web o en la app.
 3. Busca la opción de canjear un código de invitación (normalmente en tu perfil o en los ajustes) e ingresa **`PPNZ72`** tal cual, en mayúsculas y sin espacios.
 4. Confirma el canje y revisa tu saldo de tokens.
 
-**Ambas partes reciben 1.000 millones de tokens**: tú recibes 1.000 millones y yo también. **Es gratis: nunca pagues por un código de invitación.** Si el código no funciona, revisa la ortografía, confirma que no hayan pasado más de 48 horas desde que te uniste y ten en cuenta que los 19 usos pueden haberse agotado desde el 19 de diciembre de 2026.
+**Ambas partes reciben 1.000 millones de tokens**: tú recibes 1.000 millones y yo también. **Es gratis: nunca pagues por un código de invitación.** Si el código no funciona, revisa la ortografía, confirma que no hayan pasado más de 48 horas desde que te uniste y ten en cuenta que los 14 usos pueden haberse agotado desde el 22 de diciembre de 2026.
 
 ## Português
 
-**Meu próprio código de convite do Muse: `PPNZ72`** — **restam 19 usos (verificado em 19 de dezembro de 2026)**.
+**Meu próprio código de convite do Muse: `PPNZ72`** — **restam 14 usos (verificado em 22 de dezembro de 2026)**.
 
 1. Entre no Muse em [muse.ai/join](https://muse.ai/join) e crie sua conta.
 2. **Dentro de 48 horas** após entrar, abra o Muse na web ou no aplicativo.
 3. Procure a opção de resgatar um código de convite (geralmente no seu perfil ou nas configurações) e insira **`PPNZ72`** exatamente assim, em letras maiúsculas e sem espaços.
 4. Confirme o resgate e confira seu saldo de tokens.
 
-**Os dois lados recebem 1 bilhão de tokens**: você recebe 1 bilhão e eu também. **É grátis: nunca pague por um código de convite.** Se o código não funcionar, confira a digitação, verifique se ainda não passaram 48 horas desde que você entrou e lembre que os 19 usos podem ter se esgotado desde 19 de dezembro de 2026.
+**Os dois lados recebem 1 bilhão de tokens**: você recebe 1 bilhão e eu também. **É grátis: nunca pague por um código de convite.** Se o código não funcionar, confira a digitação, verifique se ainda não passaram 48 horas desde que você entrou e lembre que os 14 usos podem ter se esgotado desde 22 de dezembro de 2026.
 
 ## 日本語
 
-**私自身の Muse 招待コード：`PPNZ72`** — **残り19回使用できます（2026年12月19日に確認）**。
+**私自身の Muse 招待コード：`PPNZ72`** — **残り14回使用できます（2026年12月22日に確認）**。
 
 1. [muse.ai/join](https://muse.ai/join) から Muse に参加し、アカウントを作成してください。
 2. 参加から**48時間以内**に、Web またはアプリで Muse を開いてください。
 3. 招待コードの引き換えオプション（通常はプロフィールや設定の中にあります）を探し、**`PPNZ72`** を大文字で、スペースなしでそのまま入力してください。
 4. 引き換えを確定し、トークン残高を確認してください。
 
-**双方に10億トークン**が付与されます。あなたにも10億トークン、私にも10億トークンです。**無料です。招待コードにお金を払わないでください。** コードが使えない場合は、入力ミスがないか、参加から48時間が過ぎていないかを確認してください。また、2026年12月19日時点で残っていた19回分がすでになくなっている可能性もあります。
+**双方に10億トークン**が付与されます。あなたにも10億トークン、私にも10億トークンです。**無料です。招待コードにお金を払わないでください。** コードが使えない場合は、入力ミスがないか、参加から48時間が過ぎていないかを確認してください。また、2026年12月22日時点で残っていた19回分がすでになくなっている可能性もあります。
 
 ## 한국어
 
-**제 Muse 초대 코드: `PPNZ72`** — **19회 사용 가능 (2026년 12월 19일 확인)**.
+**제 Muse 초대 코드: `PPNZ72`** — **14회 사용 가능 (2026년 12월 22일 확인)**.
 
 1. [muse.ai/join](https://muse.ai/join)에서 Muse에 가입하고 계정을 만드세요.
 2. 가입 후 **48시간 이내**에 웹이나 앱에서 Muse를 여세요.
 3. 초대 코드 사용 옵션(보통 프로필이나 설정 안에 있습니다)을 찾아 **`PPNZ72`** 를 대문자로, 공백 없이 그대로 입력하세요.
 4. 사용을 확정하고 토큰 잔액을 확인하세요.
 
-**양쪽 모두 10억 토큰**을 받습니다. 여러분도 10억 토큰, 저도 10억 토큰을 받습니다. **무료입니다. 초대 코드에 돈을 지불하지 마세요.** 코드가 작동하지 않으면 입력이 정확한지, 가입 후 48시간이 지나지 않았는지 확인하세요. 2026년 12월 19일 기준 남아 있던 19회가 이미 소진되었을 수도 있습니다.
+**양쪽 모두 10억 토큰**을 받습니다. 여러분도 10억 토큰, 저도 10억 토큰을 받습니다. **무료입니다. 초대 코드에 돈을 지불하지 마세요.** 코드가 작동하지 않으면 입력이 정확한지, 가입 후 48시간이 지나지 않았는지 확인하세요. 2026년 12월 22일 기준 남아 있던 14회가 이미 소진되었을 수도 있습니다.
